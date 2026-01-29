@@ -13,13 +13,13 @@ _start:
   // 0b1111 deshabilita todos los tipos de interrupciones.
   msr daifset, #15
 
-  // 0x40200000 es el final de la ram, se pone ahi el stack para que no tenga conflicto con el
+  // 0x50000000 es el final de la ram, se pone ahi el stack para que no tenga conflicto con el
   // bootloader de qemu que empieza en 0x40000000. 0x40200000 es el final de una maquina virtual
-  // con 2mb de RAM. Dependiendo de la ram que asignemos seria otra direccion. Con 256 seria en 0x50
+  // con 2mb de RAM. Dependiendo de la ram que asignemos seria otra direccion.
   ldr x0, =0x50000000
   mov sp, x0
 
-  // @Cleanup Inecesario quizas?
+  // Inecesario quizas?
   mov x1, #0
 
   // Guarda en 0x30 la direccion de retorno en 0x30
