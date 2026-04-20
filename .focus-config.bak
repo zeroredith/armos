@@ -1,0 +1,28 @@
+[16]  # Version number. Do not delete.
+
+[[workspace]]
+/home/redith/Documents/os
+
+[ignore]
+.gitignore
+.git
+.vscode
+.build
+.focus-config.bak
+global.focus-config
+
+[[build commands]]
+build_working_dir:      /home/redith/Documents/os
+open_panel_on_build:    true
+clear_build_output_before_running: true
+error_regex:            ^(?P<file>.):(?P<line>\d+):(?P<col>\d+): (?P<type>error|warning): (?P<msg>.) ([(?P<msg1>.*)])?$  # see examples below
+auto_jump_to_error:     false
+
+[Debug Build]
+build_command:          ./build.sh
+key_binding:            F5
+# [Run]
+# run_command:            ./first
+# run_working_dir:        /home/redith/Documents/jaitest
+# key_binding:            F6
+

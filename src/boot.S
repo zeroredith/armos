@@ -19,7 +19,6 @@ _start:
   ldr x0, =0x50000000
   mov sp, x0
 
-  // Inecesario quizas?
   mov x1, #0
 
   // Guarda en 0x30 la direccion de retorno en 0x30
